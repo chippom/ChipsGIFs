@@ -19,5 +19,6 @@ It serves as the central hub for updates, previews, and project information.
 
 ## 📬 Contact
 For inquiries or collaboration:  
-https://chips-gifs.com/contact
+[Email Chip](mailto:chippom2@gmail.com)
+
 
