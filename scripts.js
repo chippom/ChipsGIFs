@@ -1,4 +1,4 @@
-/* scripts.js v20261211-1300 — ACTIVE SERVICE WORKER (RECONFIGURED) */
+/* scripts.js v20261211-1700 — ACTIVE SERVICE WORKER (RECONFIGURED) */
 
 
 /* Prevent FOUC: Make body visible once DOM is fully loaded */
